@@ -1,0 +1,27 @@
+/* ==========================================================================
+   Vita IV Therapy · páginas legales (privacidad, términos, cancelación, cookies, aviso legal)
+   Se carga DESPUÉS de styles.css y solo aporta la tipografía del documento.
+   ========================================================================== */
+.legal-page{background:var(--aq-50)}
+.lg{padding:calc(var(--hdr) + 3rem) 0 4.5rem}
+.lg-wrap{width:min(100% - 2.5rem,820px);margin-inline:auto}
+.lg h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1;letter-spacing:-.02em;margin:1rem 0 .7rem}
+.lg-date{font-size:.9rem;font-weight:600;color:var(--tq-d);margin-bottom:2rem;padding-bottom:1.4rem;border-bottom:1px solid rgba(6,50,63,.14)}
+.lg-body h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.15;letter-spacing:-.01em;margin:2.4rem 0 .8rem}
+.lg-body p{margin:0 0 1rem;max-width:72ch;font-size:1.02rem;line-height:1.7}
+.lg-body ul{display:grid;gap:.55rem;margin:0 0 1.3rem}
+.lg-body li{position:relative;padding-left:1.5rem;max-width:72ch;line-height:1.65}
+.lg-body li::before{content:"";position:absolute;left:.1rem;top:.55em;width:7px;height:10px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:var(--tq)}
+.lg-body strong{color:var(--ink);font-weight:700}
+.lg-body a{color:var(--tq-d);font-weight:600;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+.lg-other{margin-top:3.2rem;padding-top:1.6rem;border-top:1px solid rgba(6,50,63,.14)}
+.lg-other-t{font:700 .74rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.24em;color:var(--tq-d);margin-bottom:1rem}
+.lg-other ul{display:flex;flex-wrap:wrap;gap:.6rem}
+.lg-other a{display:inline-block;padding:.55rem 1.1rem;border-radius:99px;border:1px solid rgba(0,154,180,.3);background:rgba(255,255,255,.72);font-size:.9rem;font-weight:600;color:var(--pet);transition:background .3s,border-color .3s}
+.lg-other a:hover{background:#fff;border-color:var(--tq)}
+.legal-page .ft{padding-top:3.4rem}
+.legal-page .ft-in{padding-bottom:2rem}
+.legal-page .ft-legal a[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-offset:4px}
+@media (min-width:768px){
+  .lg{padding-top:calc(var(--hdr) + 4.5rem)}
+}

@@ -32,7 +32,7 @@
     'hero.cta1': 'Book my IV therapy today', 'hero.cta2': 'See the Vita formulas',
     'chip.1': 'Vitamins', 'chip.2': 'Minerals', 'chip.3': 'Trace elements', 'chip.4': 'Antioxidants', 'chip.5': 'Micronutrients',
     'bag.l1': 'INTRAVENOUS', 'bag.l2': 'IV THERAPY',
-    'st.1': 'Care at any hour', 'st.2': 'Countries: Mexico and Colombia', 'st.3': 'Vita formulas', 'hero.sc': 'Scroll',
+    'st.1': 'Care with immediate response', 'st.2': 'Countries: Mexico and Colombia', 'st.3': 'Personalized formulas', 'hero.sc': 'Scroll',
     'mq.1': 'Hydration', 'mq.2': 'Energy', 'mq.3': 'Glowing skin', 'mq.4': 'Performance', 'mq.5': 'Calm', 'mq.6': 'Defenses',
     'mf.t': 'Your body doesn\'t need more rush. It needs nutrients that reach <em>straight into the bloodstream</em>. At Vita IV Therapy we bring intravenous formulas of vitamins, minerals and antioxidants to wherever you are, with professional, responsible, quality care. <em>Choose calm. Choose Vita.</em>',
     'how.eb': 'Your infusion, step by step', 'how.t': 'This is how <em>Vita</em> reaches you',
@@ -41,7 +41,7 @@
     's3.t': 'We come to you', 's3.p': 'To your home, hotel, Airbnb, office or event. You just choose the place.',
     's4.t': 'Be your best self', 's4.p': 'Relax, breathe and enjoy mindful care for your health.',
     'how.cta': 'I\'m ready, let\'s start',
-    'fm.eb': 'The Vita formulas', 'fm.t': 'Six formulas. One priority: <em>you.</em>', 'fm.s': 'Each Vita is made for a different moment of your life.', 'fm.region': 'Vita formulas',
+    'fm.eb': 'The Vita formulas', 'fm.t': 'More than 30 formulas. One priority: <em>you.</em>', 'fm.s': 'Personalized formulas for every moment of your life. Ask about all of them on WhatsApp.', 'fm.region': 'Vita formulas',
     'f1.n': 'Energy Boost', 'f1.p': 'Optimizes your body\'s balance, helps neutralize free radicals and powers molecular renewal from the bloodstream.', 'f1.q': 'Encourages cellular repair and radiates energy every day.', 'f1.c': 'Get Vita Energy Boost',
     'f2.n': 'Living Cell', 'f2.p': 'A formula for complete skin care: support for hydration, elasticity, luminosity and the upkeep of its structure.', 'f2.q': 'More collagen. More glow. More you.', 'f2.c': 'Get my Living Cell',
     'f3.n': 'Max Performance', 'f3.p': 'Improves and raises your performance level and promotes fast muscle recovery.', 'f3.q': 'Don\'t compete against others: your only goal is to surpass who you were yesterday.', 'f3.c': 'Get Max Performance',
@@ -49,6 +49,10 @@
     'f5.n': 'Iron Support', 'f5.p': 'An essential mineral of hemoglobin, which carries oxygen to every tissue. It supports focus, defenses and physical performance.', 'f5.q': 'Oxygen in every cell, energy in every step.', 'f5.c': 'Get Iron Support',
     'f6.n': 'Calm & Balance', 'f6.p': 'It accompanies you through moments of anxiety, tiredness, stress, low energy and insomnia, encouraging an overall feeling of balance and relaxation.', 'f6.q': 'Calm your mind, recover your energy and smile all day.', 'f6.c': 'Get Calm & Balance',
     'disc': 'IV therapy is a wellness service and does not replace medical care.',
+    'fi.eb': 'Personalized formulas', 'fi.t': 'More than 30 formulas <em>available.</em>', 'fi.lead': 'Ask about them directly on WhatsApp.',
+    'fi.cta': 'Ask about all our available formulas on WhatsApp',
+    'fi.d.t': 'Estimated duration of each session', 'fi.d.b': 'Between 45 and 90 minutes', 'fi.d.p': 'The exact time is confirmed when we coordinate your visit, based on the formula you choose and your needs.',
+    'fi.p.t': 'Rates, availability and full details', 'fi.p.p': 'They are shared in a personalized way through WhatsApp so we can give you the most suitable information for your case.',
     'fd.eb': 'Your ideal Vita', 'fd.t': 'What do you need today? <em>Find your Vita.</em>',
     'fd.o1': 'More energy', 'fd.o2': 'Glowing skin', 'fd.o3': 'Performance and recovery', 'fd.o4': 'Complete nutrition', 'fd.o5': 'Tiredness and low oxygen', 'fd.o6': 'Calm and rest',
     'fd.empty': 'Choose how you want to feel and we\'ll show you your Vita.', 'fd.pre': 'Your ideal Vita', 'fd.cta': 'Find my perfect Vita',
@@ -70,7 +74,15 @@
     'cv1.s': 'Mexico · Yucatán', 'cv2.s': 'Mexico · Quintana Roo', 'cv3.s': 'Colombia', 'cv4.s': 'Colombia',
     'cv.also': 'We also serve', 'cv.o': 'other areas of Yucatán and Quintana Roo',
     'cv.cta': 'Do you reach my area? Ask us', 'cv.note': 'Message us to confirm availability in your area.',
-    'so.eb': 'Instagram · Facebook · TikTok', 'so.t': 'Vita in <em>your feed</em>',
+    'sf.eb': 'Safety and trust', 'sf.t': 'Our Commitment to Your <em>Safety</em>',
+    'sf.p': 'Your well-being and peace of mind are our priority. That is why we work to strict standards of quality, hygiene and professional care.',
+    'sf1.t': 'Certified, qualified staff', 'sf1.p': 'All our nurses are qualified, registered professionals with specific training in intravenous therapy.',
+    'sf2.t': 'Sterile, single-use materials', 'sf2.p': 'Every session uses hospital-grade disposable equipment and materials that are used only once and discarded after care.',
+    'sf3.t': 'Prior professional assessment', 'sf3.p': 'Before any session we carry out an assessment to understand your needs and guide you on the available options.',
+    'sf4.t': 'Hygiene and biosafety protocols', 'sf4.p': 'We follow rigorous cleaning, disinfection and safety procedures at every visit, whether at home, hotel, residence or office.',
+    'sf5.t': 'Clear and transparent information', 'sf5.p': 'Before making a decision you will receive all the information you need about the session, the process and the available services.',
+    'sf6.t': 'Voluntary decision, no commitment', 'sf6.p': 'The initial assessment is informational. You freely decide whether to continue after receiving all the information.',
+    'so.eb': 'Instagram · Facebook · TikTok · YouTube', 'so.t': 'Vita in <em>your feed</em>',
     'so.a1': 'Vita IV Therapy Instagram post: Vita Energy Boost', 'so.a2': 'Vita IV Therapy Instagram post: Vita Living Cell for skin care', 'so.a3': 'Vita IV Therapy Instagram post: Vita Max Performance', 'so.a4': 'Vita IV Therapy Instagram post: Vita Complete Myers\'',
     'so.a5': 'Vita IV Therapy Instagram post: Vita Iron Support', 'so.a6': 'Vita IV Therapy Instagram post: Vita Calm & Balance', 'so.a7': 'Vita IV Therapy Instagram post: celebrate your special moments with Vita', 'so.a8': 'Vita IV Therapy Instagram post: intravenous therapy, less rush, more life',
     'so.cta': 'Follow us and meet every formula',
@@ -83,11 +95,11 @@
     'q6.q': 'How much does it cost?', 'q6.a': 'Message us on WhatsApp and we\'ll share the details for the formula you choose.',
     'q7.q': 'Does it replace medical care?', 'q7.a': 'No. It\'s a wellness service. If you have a medical condition, check with your doctor first.',
     'ct.t1': 'Your best self begins with', 'ct.t2': 'a', 'ct.t3': 'drop',
-    'ct.p': 'Tell us how you feel and where you are. We reply on WhatsApp at any hour.',
+    'ct.p': 'Tell us how you feel and where you are. We offer immediate responses on WhatsApp, at any hour.', 'ct.wa': 'Message us on WhatsApp',
     'ct.mail': 'Email', 'ct.hrs': 'Hours', 'ct.avail': 'Available 24/7 · At-home service',
     'fo.name': 'Name*', 'fo.err': 'This field is required.', 'fo.other': 'Other', 'fo.city': 'City*', 'fo.event': 'Event', 'fo.place': 'Place', 'fo.unk': 'I\'m not sure yet', 'fo.formula': 'Formula of interest', 'fo.msg': 'Message (optional)',
     'fo.submit': 'Yes, I\'m ready: book my visit', 'fo.note': 'WhatsApp will open with your message ready to send.', 'fo.ok': 'Done! We opened WhatsApp so you can send your message.',
-    'ft.s': 'Your health, our priority', 'ft.faq': 'FAQ', 'ft.r': 'All rights reserved.', 'ft.top': 'Back to top',
+    'ft.s': 'Your health, our priority', 'ft.wa': 'Message us on WhatsApp', 'nav.s': 'Safety', 'ft.faq': 'FAQ', 'ft.r': 'All rights reserved.', 'ft.top': 'Back to top',
     'wa.l': 'Let\'s talk?'
   }};
   const META = {
@@ -216,14 +228,12 @@
      Header, menú y progreso
      ========================================================================== */
   const hdr = $('#hdr'), burger = $('#burger'), menu = $('#menu');
-  let lastY = window.scrollY;
   function setMenu(open) {
     if (!menu || !burger) return;
     menu.classList.toggle('is-open', open);
     menu.setAttribute('aria-hidden', String(!open));
     burger.setAttribute('aria-expanded', String(open));
     document.body.classList.toggle('menu-open', open);
-    if (open) hdr.classList.remove('is-hidden');
   }
   burger && burger.addEventListener('click', () => setMenu(!menu.classList.contains('is-open')));
   $$('a', menu).forEach((a) => a.addEventListener('click', () => setMenu(false)));
@@ -250,13 +260,7 @@
     if (bar) bar.style.setProperty('--p', p.toFixed(4));
     if (tubeProg) tubeProg.style.setProperty('--p', p.toFixed(4));
     nodes.forEach((n) => n.classList.toggle('on', n._y !== undefined && y + innerHeight * 0.45 >= n._y));
-    if (hdr) {
-      hdr.classList.toggle('is-small', y > 80);
-      const menuOpen = menu && menu.classList.contains('is-open');
-      if (y > 220 && y > lastY + 4 && !menuOpen) hdr.classList.add('is-hidden');
-      else if (y < lastY - 4 || y < 120) hdr.classList.remove('is-hidden');
-    }
-    lastY = y;
+    if (hdr) hdr.classList.toggle('is-small', y > 80); /* el encabezado queda siempre fijo y visible */
   }
 
   /* ==========================================================================
