@@ -41,13 +41,13 @@
     's3.t': 'We come to you', 's3.p': 'To your home, hotel, Airbnb, office or event. You just choose the place.',
     's4.t': 'Be your best self', 's4.p': 'Relax, breathe and enjoy mindful care for your health.',
     'how.cta': 'I\'m ready, let\'s start',
-    'fm.eb': 'The Vita formulas', 'fm.t': 'More than 30 formulas. One priority: <em>you.</em>', 'fm.s': 'Personalized formulas for every moment of your life. Ask about all of them on WhatsApp.', 'fm.region': 'Vita formulas',
-    'f1.n': 'Energy Boost', 'f1.p': 'Optimizes your body\'s balance, helps neutralize free radicals and powers molecular renewal from the bloodstream.', 'f1.q': 'Encourages cellular repair and radiates energy every day.', 'f1.c': 'Get Vita Energy Boost',
-    'f2.n': 'Living Cell', 'f2.p': 'A formula for complete skin care: support for hydration, elasticity, luminosity and the upkeep of its structure.', 'f2.q': 'More collagen. More glow. More you.', 'f2.c': 'Get my Living Cell',
-    'f3.n': 'Max Performance', 'f3.p': 'Improves and raises your performance level and promotes fast muscle recovery.', 'f3.q': 'Don\'t compete against others: your only goal is to surpass who you were yesterday.', 'f3.c': 'Get Max Performance',
-    'f4.n': 'Complete Myers\'', 'f4.p': 'Orthomolecular intravenous nutrition that replenishes nutrients directly through the bloodstream, with immediate cellular absorption and maximum bioavailability.', 'f4.q': 'Cellular synergy that awakens your full vitality.', 'f4.c': 'Get Complete Myers\'',
-    'f5.n': 'Iron Support', 'f5.p': 'An essential mineral of hemoglobin, which carries oxygen to every tissue. It supports focus, defenses and physical performance.', 'f5.q': 'Oxygen in every cell, energy in every step.', 'f5.c': 'Get Iron Support',
-    'f6.n': 'Calm & Balance', 'f6.p': 'It accompanies you through moments of anxiety, tiredness, stress, low energy and insomnia, encouraging an overall feeling of balance and relaxation.', 'f6.q': 'Calm your mind, recover your energy and smile all day.', 'f6.c': 'Get Calm & Balance',
+    'fm.eb': 'The Vita formulas', 'fm.t': 'More than 30 formulas. One priority: <em>you.</em>', 'fm.s': 'Personalized formulas for every moment of your life. Ask about all of them on WhatsApp.', 'fm.region': 'Vita formulas', 'fm.c': 'Book Now',
+    'f1.n': 'Energy Boost', 'f1.p': 'Optimizes your body\'s balance, helps neutralize free radicals and powers molecular renewal from the bloodstream.', 'f1.q': 'Encourages cellular repair and radiates energy every day.',
+    'f2.n': 'Living Cell', 'f2.p': 'A formula for complete skin care: support for hydration, elasticity, luminosity and the upkeep of its structure.', 'f2.q': 'More collagen. More glow. More you.',
+    'f3.n': 'Max Performance', 'f3.p': 'Improves and raises your performance level and promotes fast muscle recovery.', 'f3.q': 'Don\'t compete against others: your only goal is to surpass who you were yesterday.',
+    'f4.n': 'Complete Myers\'', 'f4.p': 'Orthomolecular intravenous nutrition that replenishes nutrients directly through the bloodstream, with immediate cellular absorption and maximum bioavailability.', 'f4.q': 'Cellular synergy that awakens your full vitality.',
+    'f5.n': 'Iron Support', 'f5.p': 'An essential mineral of hemoglobin, which carries oxygen to every tissue. It supports focus, defenses and physical performance.', 'f5.q': 'Oxygen in every cell, energy in every step.',
+    'f6.n': 'Calm & Balance', 'f6.p': 'It accompanies you through moments of anxiety, tiredness, stress, low energy and insomnia, encouraging an overall feeling of balance and relaxation.', 'f6.q': 'Calm your mind, recover your energy and smile all day.',
     'disc': 'IV therapy is a wellness service and does not replace medical care.',
     'fi.eb': 'Personalized formulas', 'fi.t': 'More than 30 formulas <em>available.</em>', 'fi.lead': 'Ask about them directly on WhatsApp.',
     'fi.cta': 'Ask about all our available formulas on WhatsApp',
@@ -70,11 +70,11 @@
     'ev.cta': 'I want Vita at my event',
     'ev.ring': 'WEDDINGS • PRIVATE GATHERINGS • BACHELOR & BACHELORETTE PARTIES • BIRTHDAYS • SPECIAL CELEBRATIONS •',
     'ev.btn': 'Ask about group options',
-    'cv.eb': 'Coverage', 'cv.t': 'Mérida, Cancún, Medellín, Cartagena… <em>and more</em>',
+    'cv.p': 'Mexico · Colombia', 'cv.eb': 'Coverage', 'cv.t': 'Mérida, Cancún, Medellín, Cartagena… <em>and more</em>',
     'cv1.s': 'Mexico · Yucatán', 'cv2.s': 'Mexico · Quintana Roo', 'cv3.s': 'Colombia', 'cv4.s': 'Colombia',
-    'cv.also': 'We also serve', 'cv.o': 'other areas of Yucatán and Quintana Roo',
-    'cv.cta': 'Do you reach my area? Ask us', 'cv.note': 'Message us to confirm availability in your area.',
-    'cp.eb': 'Our IV therapies', 'cp.t': 'We offer <em>NAD+</em>, Glutathione and High-Dose Vitamin C',
+    'cv.also': 'We also serve', 'cv.o1': 'Other areas of Yucatán', 'cv.o2': 'Other areas of Quintana Roo',
+    'cv.cta': 'Check availability in your location', 'cv.note': 'Message us to confirm availability in your area.',
+    'cp.t': 'Among our most requested components, we highlight <em>NAD+</em>, <em>Glutathione</em>, <em>High-Dose Vitamin C</em>, <em>L-Carnitine</em>, <em>Magnesium</em>, <em>Zinc</em> and other essential nutrients present in our IV therapies.',
     'cp.p1': 'Discover some of the most requested components in our IV therapies: <strong>Glutathione</strong>, <strong>High-Dose Vitamin C</strong>, <strong>NAD+</strong>, <strong>B Complex</strong>, <strong>Vitamin B12</strong>, minerals, antioxidants and essential electrolytes. Our formulas are designed for those seeking overall well-being, advanced hydration and trusted nutritional support, accompanied by a carefully designed experience that adapts to your lifestyle.',
     'cp.p2': 'They are the preferred choice of travelers, executives, athletes and people with demanding routines who want to complement their energy, vitality, recovery, deep hydration and immune function support.',
     'cp.p3': 'At VITA IV THERAPY we bring the experience directly to you, serving hotels, resorts, villas, vacation rentals, residences and offices. If you are looking for at-home intravenous therapy, IV drip therapy, intravenous vitamins, IV hydration, NAD+ therapy, intravenous glutathione, high-dose vitamin C, wellness therapies or personalized vitamin drips, our team is ready to give you professional, personalized care adapted to your needs.',
@@ -89,12 +89,12 @@
     'so.eb': 'Instagram · Facebook · TikTok · YouTube', 'so.t': 'Vita in <em>your feed</em>',
     'so.a1': 'Vita IV Therapy Instagram post: Vita Energy Boost', 'so.a2': 'Vita IV Therapy Instagram post: Vita Living Cell for skin care', 'so.a3': 'Vita IV Therapy Instagram post: Vita Max Performance', 'so.a4': 'Vita IV Therapy Instagram post: Vita Complete Myers\'',
     'so.a5': 'Vita IV Therapy Instagram post: Vita Iron Support', 'so.a6': 'Vita IV Therapy Instagram post: Vita Calm & Balance', 'so.a7': 'Vita IV Therapy Instagram post: celebrate your special moments with Vita', 'so.a8': 'Vita IV Therapy Instagram post: intravenous therapy, less rush, more life',
-    'so.cta': 'Follow us and meet every formula',
+    'so.cta': 'Follow us to discover the Vita experience',
     'faq.eb': 'Frequently asked questions', 'faq.t': 'We answer your <em>questions</em>', 'faq.cta': 'I have another question',
     'q1.q': 'Where do you offer the service?', 'q1.a': 'We come to your home, hotel, Airbnb, office and events in Mexico (Yucatán, Quintana Roo, Mexico City and Baja California Sur) and in Colombia (Medellín, Cali, Cartagena and Bogotá). Message us to confirm your area.',
     'q2.q': 'What are your hours?', 'q2.a': 'We\'re available 24/7. Message us on WhatsApp at any hour.',
     'q3.q': 'What is IV therapy?', 'q3.a': 'Formulas with vitamins, minerals, trace elements, antioxidants and micronutrients that rehydrate, revitalize and strengthen your energy.',
-    'q4.q': 'How do I choose my formula?', 'q4.a': 'Use the «Find your Vita» tool on this page or message us on WhatsApp and we\'ll guide you.',
+    'q4.q': 'How do I choose my formula?', 'q4.a': 'There are two ways: choose how you want to feel in <a href="#encuentra">«Find your Vita»</a> and we\'ll show you your ideal formula, or <a data-wa="Hola Vita IV Therapy, necesito ayuda para elegir mi fórmula" data-wa-en="Hi Vita IV Therapy, I need help choosing my formula" href="#contacto">message us on WhatsApp</a> and we\'ll guide you.',
     'q5.q': 'Do you serve events and groups?', 'q5.a': 'Yes: weddings, private gatherings, bachelor and bachelorette parties, birthdays and special celebrations. Ask about group options.',
     'q6.q': 'How much does it cost?', 'q6.a': 'Message us on WhatsApp and we\'ll share the details for the formula you choose.',
     'q7.q': 'Does it replace medical care?', 'q7.a': 'No. It\'s a wellness service. If you have a medical condition, check with your doctor first.',
@@ -584,6 +584,16 @@
       n.style.setProperty('--p', p.toFixed(3));
     });
   }
+
+  /* Zonas de atención por ciudad: mismo desplegable animado que el FAQ (openFaq / closeFaq) */
+  $$('.cv-d').forEach((d) => {
+    $('summary', d).addEventListener('click', (e) => {
+      e.preventDefault();
+      if (d.classList.contains('is-open')) closeFaq(d); else openFaq(d);
+      /* la página cambia de alto: reubica el tubo de progreso y el relleno de los nombres */
+      setTimeout(() => { placeNodes(); requestUpdate(); }, 560);
+    });
+  });
 
   /* ==========================================================================
      Redes · tilt 3D
