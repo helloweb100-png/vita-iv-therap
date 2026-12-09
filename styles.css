@@ -322,6 +322,7 @@ h1{margin:0}
    5b · MÁS FÓRMULAS, DURACIÓN Y TARIFAS
    ========================================================================== */
 .fi{background:var(--aq-50);padding:4rem 0}
+.fi.sec{padding-bottom:2.5rem}
 .fi .sec-head{margin-bottom:1.6rem}
 .fi h2{font-size:clamp(2.2rem,6vw,4.4rem)}
 .fi-cta{margin-bottom:2.4rem}
@@ -332,6 +333,19 @@ h1{margin:0}
 .fi-card h3{font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.15}
 .fi-big{font:600 clamp(1.9rem,4vw,2.5rem)/1.1 var(--serif);color:var(--tq-d)}
 .fi-card p:not(.fi-big){font-size:1rem}
+
+/* ==========================================================================
+   5c · COMPONENTES MÁS SOLICITADOS
+   ========================================================================== */
+.cp{background:var(--aq-50)}
+.cp.sec{padding-top:0}
+.cp-card{display:grid;gap:1.4rem;padding:1.8rem 1.4rem}
+.cp-head{display:grid;gap:1rem;align-content:start}
+.cp h2{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1}
+.cp-txt{display:grid;gap:1rem}
+.cp-txt p{font-size:1rem;line-height:1.7}
+.cp-txt .cp-lead{font-size:1.1rem;color:var(--ink)}
+.cp-txt strong{color:var(--tq-d);font-weight:700}
 
 /* ==========================================================================
    6 · ENCUENTRA TU VITA
@@ -528,7 +542,6 @@ h1{margin:0}
 .ft-in{position:relative;display:grid;gap:1.6rem;z-index:1;padding-bottom:12vw}
 .ft-logo{filter:brightness(0) invert(1);width:150px;height:auto;margin-bottom:.8rem}
 .ft-slogan{font:600 italic 1.8rem/1.1 var(--serif);color:#fff}
-.ft-slogan-s{font-size:.95rem}
 .ft-nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-weight:600}
 .ft-nav a:hover{color:var(--tq-ll)}
 .ft-disc{font-size:.85rem;max-width:60ch}
@@ -599,6 +612,7 @@ h1{margin:0}
   .hdr-logo img{height:44px}
   .lead{font-size:1.2rem}
   .sf-grid{grid-template-columns:repeat(3,1fr)}
+  .cp-card{grid-template-columns:.85fr 1.15fr;gap:3rem;padding:3rem}
   .hero-grid{grid-template-columns:1fr 1fr;align-items:center;gap:2rem;min-height:calc(100svh - 150px);padding-top:calc(var(--hdr) + 1.5rem)}
   .hero-scene{order:0;height:min(76vh,660px)}
   .scene-rot{--r:205px}
