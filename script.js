@@ -70,7 +70,7 @@
     'ev.cta': 'I want Vita at my event',
     'ev.ring': 'WEDDINGS • PRIVATE GATHERINGS • BACHELOR & BACHELORETTE PARTIES • BIRTHDAYS • SPECIAL CELEBRATIONS •',
     'ev.btn': 'Ask about group options',
-    'cv.p': 'Mexico · Colombia', 'cv.eb': 'Coverage', 'cv.t': 'Mérida, Cancún, Medellín, Cartagena… <em>and more</em>',
+    'cv.p': 'Colombia · Mexico', 'cv.eb': 'Coverage', 'cv.t': 'Medellín, Cartagena, Mérida, Cancún… <em>and more</em>',
     'cv1.s': 'Mexico · Yucatán', 'cv2.s': 'Mexico · Quintana Roo', 'cv3.s': 'Colombia', 'cv4.s': 'Colombia',
     'cv.also': 'We also serve', 'cv.o1': 'Other areas of Yucatán', 'cv.o2': 'Other areas of Quintana Roo',
     'cv.cta': 'Check availability in your location', 'cv.note': 'Message us to confirm availability in your area.',
